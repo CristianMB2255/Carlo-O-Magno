@@ -1,50 +1,173 @@
 {
 	"projectFormatVersion": 1,
 	"savedWithRelease": 49502,
-	"name": "Carlo o Magno",
+	"name": "TowerDefenseWizard",
 	"runtime": "c3",
-	"useWorker": "auto",
+	"useWorker": "dom",
 	"bundleAddons": false,
-	"usedAddons": [],
-	"uniqueId": "gdodwnghpni",
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Keyboard",
+			"name": "Keyboard",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Bullet",
+			"name": "Bullet",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "nbskuscgyip",
 	"objectTypes": {
-		"items": [],
+		"items": [
+			"Wall",
+			"Ground",
+			"Interior",
+			"Tower",
+			"Wizard",
+			"EnemyBasic",
+			"EnemyFast",
+			"EnemyHeavy",
+			"PotionDamage",
+			"PotionSlow",
+			"PotionDot",
+			"PotionArea",
+			"TxtTowerHealth",
+			"Keyboard",
+			"TxtMoney",
+			"AreaMarker"
+		],
 		"subfolders": []
 	},
-	"functionsName": "Funções",
+	"functionsName": "Functions",
 	"autosaveData": null,
 	"containers": [],
 	"families": {
-		"items": [],
+		"items": [
+			"EnemyFamily",
+			"PotionFamily"
+		],
 		"subfolders": []
 	},
 	"layouts": {
 		"items": [
-			"Layout 1"
+			"Main"
 		],
 		"subfolders": []
 	},
 	"eventSheets": {
-		"items": [],
+		"items": [
+			"MainEventSheet"
+		],
 		"subfolders": []
 	},
 	"rootFileFolders": {
 		"script": {
 			"items": [
 				{
-					"name": "principal.js",
+					"name": "config.js",
 					"type": "application/javascript",
-					"sid": 557856249203432,
+					"sid": 354296220190967,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "enemies.js",
+					"type": "application/javascript",
+					"sid": 927429813103682,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "potions.js",
+					"type": "application/javascript",
+					"sid": 672574904163246,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "wizard.js",
+					"type": "application/javascript",
+					"sid": 763307584658691,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "tower.js",
+					"type": "application/javascript",
+					"sid": 322742531587904,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "game.js",
+					"type": "application/javascript",
+					"sid": 599022595702542,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "main.js",
+					"type": "application/javascript",
+					"sid": 812345678901234,
 					"script-info": {
 						"purpose": "main"
 					}
 				},
 				{
-					"name": "importarParaEventos.js",
+					"name": "economy.js",
 					"type": "application/javascript",
-					"sid": 106957942991624,
+					"sid": 648415030600633,
 					"script-info": {
-						"purpose": "imports-for-events"
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "markers.js",
+					"type": "application/javascript",
+					"sid": 787787903161172,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "upgrades.js",
+					"type": "application/javascript",
+					"sid": 538120012028633,
+					"script-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "helpers.js",
+					"type": "application/javascript",
+					"sid": 428954679439118,
+					"script-info": {
+						"purpose": "none"
 					}
 				}
 			],
@@ -67,64 +190,7 @@
 			"subfolders": []
 		},
 		"icon": {
-			"items": [
-				{
-					"name": "icon-16.png",
-					"type": "image/png",
-					"sid": 367638963008840,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "icon-32.png",
-					"type": "image/png",
-					"sid": 444910328502572,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "icon-64.png",
-					"type": "image/png",
-					"sid": 697519943117409,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "icon-128.png",
-					"type": "image/png",
-					"sid": 250747144359102,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "icon-256.png",
-					"type": "image/png",
-					"sid": 445081462820795,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "icon-512.png",
-					"type": "image/png",
-					"sid": 850545942048966,
-					"icon-info": {
-						"purpose": "app-icon"
-					}
-				},
-				{
-					"name": "loading-logo.png",
-					"type": "image/png",
-					"sid": 500168364405898,
-					"icon-info": {
-						"purpose": "loading-logo"
-					}
-				}
-			],
+			"items": [],
 			"subfolders": []
 		},
 		"general": {
@@ -133,9 +199,7 @@
 		}
 	},
 	"timelines": {
-		"items": [
-			"Linha do tempo 1"
-		],
+		"items": [],
 		"subfolders": [
 			{
 				"items": [],
@@ -144,9 +208,7 @@
 		]
 	},
 	"flowcharts": {
-		"items": [
-			"Fluxograma 1"
-		],
+		"items": [],
 		"subfolders": []
 	},
 	"models3d": {
@@ -154,19 +216,19 @@
 		"subfolders": []
 	},
 	"properties": {
-		"description": "",
+		"description": "Esqueleto funcional de Tower Defense com mago e pocoes.",
 		"version": "1.0.0.0",
 		"autoIncrementVersion": false,
 		"author": "",
 		"authorEmail": "",
 		"authorWebsite": "",
-		"appId": "",
-		"pixelRounding": true,
+		"appId": "com.example.towerdefensewizard",
+		"pixelRounding": false,
 		"zAxisScale": "regular",
 		"fov": 0.7853981633974483,
 		"useLoaderLayout": false,
-		"fullscreenMode": "letterbox-integer-scale",
-		"fullscreenQuality": "low",
+		"fullscreenMode": "letterbox-scale",
+		"fullscreenQuality": "high",
 		"viewportFit": "auto",
 		"backgroundColor": [
 			0,
@@ -175,32 +237,32 @@
 			0
 		],
 		"splashColor": [
-			1,
-			1,
-			1,
+			0,
+			0,
+			0,
 			0
 		],
 		"useThemeColor": false,
 		"themeColor": [
-			1,
-			1,
-			1,
+			0,
+			0,
+			0,
 			0
 		],
-		"orientations": "landscape",
-		"webgpu": "auto",
+		"orientations": "any",
+		"webgpu": "no",
 		"multitexturing": "auto",
 		"gpuPreference": "high-performance",
 		"framerateMode": "vsync",
 		"fixedFramerate": 30,
-		"sampling": "nearest",
+		"sampling": "trilinear",
 		"downscaling": "medium",
 		"renderingMode": "auto",
 		"anisotropicFiltering": "auto",
-		"zNear": 10,
-		"zFar": 100000,
+		"zNear": 1,
+		"zFar": 10000,
 		"maxSpriteSheetSize": 2048,
-		"loaderStyle": "splash",
+		"loaderStyle": "progress",
 		"preloadSounds": true,
 		"uidAllocationMode": "increment",
 		"cordovaiOSScheme": "app",
@@ -208,7 +270,7 @@
 		"exportFileStructure": "folders",
 		"scriptsType": "module"
 	},
-	"viewportWidth": 854,
-	"viewportHeight": 480,
-	"firstLayout": null
+	"viewportWidth": 1280,
+	"viewportHeight": 720,
+	"firstLayout": "Main"
 }

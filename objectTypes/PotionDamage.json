@@ -1,0 +1,56 @@
+{
+	"name": "PotionDamage",
+	"plugin-id": "Sprite",
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"sid": 125870480132747,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"name": "Bullet",
+			"behaviorId": "Bullet",
+			"sid": 697417706089040,
+			"properties": {
+				"speed": 0,
+				"acceleration": 0,
+				"gravity": 0,
+				"set-angle": "yes",
+				"rotate-speed": 0,
+				"bounce-off-solids": "no",
+				"destroy-outside-layout": "yes"
+			}
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 16,
+						"height": 16,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"duration": 1,
+						"tag": "",
+						"useCollisionPoly": false,
+						"imageSpriteId": 4772938,
+						"sid": 879269105761814
+					}
+				],
+				"sid": 563878225503005,
+				"name": "Default",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

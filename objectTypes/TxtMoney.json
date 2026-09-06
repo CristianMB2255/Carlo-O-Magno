@@ -1,0 +1,10 @@
+{
+	"name": "TxtMoney",
+	"plugin-id": "Text",
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"sid": 824725618595411,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

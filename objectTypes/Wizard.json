@@ -1,0 +1,49 @@
+{
+	"name": "Wizard",
+	"plugin-id": "Sprite",
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"sid": 878924167964742,
+	"instanceVariables": [
+		{
+			"name": "AttackTimer",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 944347163752538
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 48,
+						"height": 48,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"duration": 1,
+						"tag": "",
+						"useCollisionPoly": false,
+						"imageSpriteId": 3439534,
+						"sid": 533107817876971
+					}
+				],
+				"sid": 688512125293379,
+				"name": "Default",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

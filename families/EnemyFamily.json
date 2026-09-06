@@ -1,0 +1,13 @@
+{
+	"name": "EnemyFamily",
+	"plugin-id": "Sprite",
+	"sid": 852775419348898,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"EnemyBasic",
+		"EnemyFast",
+		"EnemyHeavy"
+	]
+}

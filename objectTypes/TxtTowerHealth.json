@@ -1,0 +1,10 @@
+{
+	"name": "TxtTowerHealth",
+	"plugin-id": "Text",
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"sid": 916437479158298,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

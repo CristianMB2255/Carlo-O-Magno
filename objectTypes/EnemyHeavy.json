@@ -1,0 +1,148 @@
+{
+	"name": "EnemyHeavy",
+	"plugin-id": "Sprite",
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"sid": 476879869308478,
+	"instanceVariables": [
+		{
+			"name": "MaxHealth",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 889754175248002
+		},
+		{
+			"name": "Health",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 294513797036424
+		},
+		{
+			"name": "Speed",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 622795834464379
+		},
+		{
+			"name": "BaseSpeed",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 484006464705758
+		},
+		{
+			"name": "Damage",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 810066368972316
+		},
+		{
+			"name": "EnemyType",
+			"type": "string",
+			"desc": "",
+			"show": true,
+			"sid": 195654443177733
+		},
+		{
+			"name": "SlowTimer",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 635003850447220
+		},
+		{
+			"name": "SlowFactor",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 957435136113275
+		},
+		{
+			"name": "DotTimer",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 185050530554923
+		},
+		{
+			"name": "DotDamage",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 478272210786907
+		},
+		{
+			"name": "DotTickTimer",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 222280176162665
+		},
+		{
+			"name": "DotTickInterval",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 891011328333670
+		},
+		{
+			"name": "Reward",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 894130212242357
+		}
+	],
+	"behaviorTypes": [
+		{
+			"name": "Bullet",
+			"behaviorId": "Bullet",
+			"sid": 386279687249624,
+			"properties": {
+				"speed": 0,
+				"acceleration": 0,
+				"gravity": 0,
+				"set-angle": "yes",
+				"rotate-speed": 0,
+				"bounce-off-solids": "no",
+				"destroy-outside-layout": "yes"
+			}
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 44,
+						"height": 44,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"duration": 1,
+						"tag": "",
+						"useCollisionPoly": false,
+						"imageSpriteId": 8408443,
+						"sid": 425008707885884
+					}
+				],
+				"sid": 339209539570237,
+				"name": "Default",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

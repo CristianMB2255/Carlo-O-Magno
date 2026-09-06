@@ -1,0 +1,14 @@
+{
+	"name": "PotionFamily",
+	"plugin-id": "Sprite",
+	"sid": 547412899847981,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"PotionDamage",
+		"PotionSlow",
+		"PotionDot",
+		"PotionArea"
+	]
+}
